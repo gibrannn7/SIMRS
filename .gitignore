@@ -1,0 +1,196 @@
+# ==============================================================================
+# SIMRS IBUNDA - ROOT .GITIGNORE
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. AI AGENT & INTERNAL SPECS
+# ------------------------------------------------------------------------------
+# Berkas instruksi AI agent, prompt rules, dan blueprint perancangan internal
+AGENTS.md
+blueprint.md
+BLUEPRINT.md
+PRODUCT.md
+instructions.md
+*.prompt
+*.prompt.md
+prompts/
+
+# AI Tooling & Assistant Configurations
+.cursor/
+.cursorrules
+.windsurf/
+.clinerules
+.claude/
+.gemini/
+.agent/
+.github/copilot-instructions.md
+
+# Berkas catatan, coretan, dan draft pengembangan (scratch/notes)
+notes/
+notes.txt
+notes.md
+TODO.md
+scratch/
+scratch.*
+tmp/
+temp/
+*.draft
+*.bak
+*.old
+*.patch
+
+# ------------------------------------------------------------------------------
+# 2. DOKUMENTASI INTERNAL & BOILERPLATE ARTIFACTS
+# ------------------------------------------------------------------------------
+# Berkas referensi PDF & manual internal fasyankes
+docs/*.pdf
+docs/satusehat-sandboxapi.md
+docs/postman-satusehat/workspace-readme.md
+
+# Boilerplate bawaan framework (Next.js & Alembic default)
+frontend/README.md
+frontend/public/file.svg
+frontend/public/globe.svg
+frontend/public/next.svg
+frontend/public/vercel.svg
+frontend/public/window.svg
+backend/alembic/README
+
+# ------------------------------------------------------------------------------
+# 3. ENVIRONMENT & CREDENTIALS (SECURITY FIRST)
+# ------------------------------------------------------------------------------
+# Seluruh berkas environment variabel dan secret tokens
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env.local
+
+# Kecualikan template konfigurasi agar tetap terlacak di repository
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Kunci kriptografi, sertifikat, & token privat
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+
+# Postman environment export lokal yang berpotensi berisi API Key/Token riil
+docs/postman-satusehat/*.local.json
+docs/postman-satusehat/*private*.json
+docs/postman-satusehat/*Personal*.json
+
+# ------------------------------------------------------------------------------
+# 4. PYTHON & BACKEND (FASTAPI / ALEMBIC / PYTEST)
+# ------------------------------------------------------------------------------
+# Bytecode & Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+backend/**/__pycache__/
+backend/alembic/**/__pycache__/
+backend/app/**/__pycache__/
+backend/tests/**/__pycache__/
+
+# Pytest & Coverage reports
+.pytest_cache/
+backend/.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ------------------------------------------------------------------------------
+# 5. NODE.JS & FRONTEND (NEXT.JS 15 / TURBOPACK)
+# ------------------------------------------------------------------------------
+# Package Dependencies
+node_modules/
+frontend/node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js Build Output & Compilation Cache
+.next/
+frontend/.next/
+out/
+frontend/out/
+build/
+dist/
+.turbo/
+
+# TypeScript & Build Info
+*.tsbuildinfo
+next-env.d.ts
+frontend/next-env.d.ts
+
+# Package Manager Debug Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vercel Deployment Cache
+.vercel/
+
+# ------------------------------------------------------------------------------
+# 6. BASIS DATA LOKAL & LOGS
+# ------------------------------------------------------------------------------
+*.log
+logs/
+*.tmp
+*.swp
+
+# Basis data SQLite / dump lokal sementara
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# ------------------------------------------------------------------------------
+# 7. OS & CODE EDITORS (HYGIENE)
+# ------------------------------------------------------------------------------
+# OS Artifacts (Windows / macOS / Linux)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor & IDE Settings
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.sublime-workspace
+*.sublime-project
+*.swo
+*~
